@@ -1,0 +1,30 @@
+runs/
+dataset/coco/
+dataset/raw/
+dataset/vis_samples_*/
+*.pt
+*.onnx
+*.om
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+*weights*.zip

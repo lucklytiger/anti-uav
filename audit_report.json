@@ -1,0 +1,98 @@
+{
+  "train": {
+    "split": "train",
+    "modality": "visible",
+    "n_seqs": 160,
+    "n_seqs_found": 160,
+    "missing_seqs": 0,
+    "missing_annos": 0,
+    "total_frames": 149528,
+    "empty_frames": 7336,
+    "empty_ratio": 0.0491,
+    "total_boxes": 142279,
+    "invalid_boxes": 7249,
+    "bbox_w": {
+      "min": 1,
+      "p10": 64,
+      "p50": 109,
+      "p90": 211,
+      "max": 493
+    },
+    "bbox_h": {
+      "min": 1,
+      "p10": 38,
+      "p50": 58,
+      "p90": 80,
+      "max": 197
+    },
+    "bbox_area": {
+      "min": 1,
+      "p50": 6390,
+      "max": 70006
+    }
+  },
+  "val": {
+    "split": "val",
+    "modality": "visible",
+    "n_seqs": 67,
+    "n_seqs_found": 67,
+    "missing_seqs": 0,
+    "missing_annos": 0,
+    "total_frames": 61999,
+    "empty_frames": 3697,
+    "empty_ratio": 0.0596,
+    "total_boxes": 58444,
+    "invalid_boxes": 3555,
+    "bbox_w": {
+      "min": 8,
+      "p10": 65,
+      "p50": 115,
+      "p90": 196,
+      "max": 380
+    },
+    "bbox_h": {
+      "min": 4,
+      "p10": 38,
+      "p50": 61,
+      "p90": 87,
+      "max": 215
+    },
+    "bbox_area": {
+      "min": 32,
+      "p50": 7293,
+      "max": 60912
+    }
+  },
+  "test": {
+    "split": "test",
+    "modality": "visible",
+    "n_seqs": 91,
+    "n_seqs_found": 91,
+    "missing_seqs": 0,
+    "missing_annos": 0,
+    "total_frames": 85374,
+    "empty_frames": 5650,
+    "empty_ratio": 0.0662,
+    "total_boxes": 79777,
+    "invalid_boxes": 5597,
+    "bbox_w": {
+      "min": 7,
+      "p10": 53,
+      "p50": 122,
+      "p90": 198,
+      "max": 299
+    },
+    "bbox_h": {
+      "min": 5,
+      "p10": 41,
+      "p50": 69,
+      "p90": 103,
+      "max": 168
+    },
+    "bbox_area": {
+      "min": 35,
+      "p50": 8640,
+      "max": 42000
+    }
+  }
+}

@@ -1,0 +1,6 @@
+path: /content/anti-uav/dataset/coco/visible
+train: train
+val: val
+names:
+  0: drone
+nc: 1

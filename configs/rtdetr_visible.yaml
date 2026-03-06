@@ -1,0 +1,16 @@
+# RT-DETR visible 训练配置
+data_root: ./dataset
+coco_root: ./dataset/coco
+runs_root: ./runs
+modality: visible
+
+model: rtdetr-l.pt
+imgsz: 1280
+epochs: 100
+batch: 8
+workers: 4
+device: 0
+
+classes: [drone]
+num_classes: 1
+seed: 42
